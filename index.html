@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prestige Property & Luxury Homes, Illawarra & South Coast | Spinelli Real Estate</title>
+<meta name="description" content="Spinelli Prestige: luxury residential sales and marketing across the Illawarra and South Coast.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--line:#000;--pad:clamp(16px,1.3vw,24px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Inter Tight","Helvetica Neue",Helvetica,Arial,sans-serif;background:#fff;color:#000;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* header */
+header{position:sticky;top:0;z-index:20;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px var(--pad);border-bottom:1px solid var(--line);margin:0 var(--pad)}
+header{margin:0;padding:14px calc(var(--pad)) 14px}
+.hwrap{position:sticky;top:0;z-index:20;background:#fff;padding:0 var(--pad)}
+.hwrap header{position:static;padding:14px 0;margin:0}
+.brand{display:flex;align-items:center;gap:14px}
+.mono{font-weight:700;font-size:34px;letter-spacing:-.04em;line-height:1}
+.brand small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding-left:14px;border-left:1px solid #000}
+nav ul{display:flex;gap:clamp(20px,3vw,48px)}
+nav a{font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+/* hero */
+.hero{position:relative;margin:0 var(--pad);height:min(calc(100vh - 96px),720px);min-height:420px;overflow:hidden}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1s}
+.slide.on{opacity:1}
+.ph{width:100%;height:100%}
+.g1{background:linear-gradient(180deg,#9fc3e0 0%,#d9e4ea 45%,#b9b09f 46%,#6f6a60 100%)}
+.g2{background:linear-gradient(180deg,#c9b8a6 0%,#e8ddd0 40%,#8a9a8f 41%,#3f4a44 100%)}
+.g3{background:linear-gradient(180deg,#7ea3c4 0%,#cfe0ea 50%,#5c7f8f 51%,#27414d 100%)}
+.g4{background:linear-gradient(180deg,#d8cfc4 0%,#efe9e1 45%,#a39785 46%,#5a5246 100%)}
+.cap{position:absolute;left:22px;bottom:30px;color:#fff}
+.cap h2{font-size:clamp(40px,6vw,72px);font-weight:600;letter-spacing:-.01em;text-transform:uppercase;line-height:1}
+.cap p{margin-top:14px;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.dots{position:absolute;right:22px;bottom:30px;display:flex;gap:10px}
+.dots button{width:40px;height:2px;border:0;background:rgba(255,255,255,.45);cursor:pointer}
+.dots button.on{background:#fff}
+.divider{height:1px;background:#000;margin:var(--pad) var(--pad) 0;position:relative}
+.divider:after{content:"";position:absolute;left:50%;top:0;border:8px solid transparent;border-top:8px solid #000;transform:translateX(-50%)}
+/* intro */
+.intro{display:grid;grid-template-columns:repeat(12,1fr);padding:90px var(--pad)}
+.intro p{grid-column:4/11;font-family:"Source Serif 4",Georgia,serif;font-size:17px;line-height:1.55;max-width:560px}
+/* section heading */
+.sec-h{display:flex;justify-content:space-between;align-items:flex-end;padding:0 var(--pad) 10px;margin:0 var(--pad);padding-left:0;padding-right:0;border-bottom:1px solid #000}
+.sec-h h2{font-size:clamp(36px,4.5vw,60px);font-weight:600;text-transform:uppercase;letter-spacing:-.02em;line-height:1}
+.sec-h a{font-size:10px;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid #000;padding-bottom:2px}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--pad);padding:var(--pad);margin-top:var(--pad)}
+.feat a:hover .ph{transform:scale(1.03)}
+.feat .img{aspect-ratio:4/3;overflow:hidden}
+.feat .ph{transition:transform .6s}
+.feat h3{margin-top:18px;font-size:clamp(24px,2.4vw,34px);font-weight:600;text-transform:uppercase;letter-spacing:-.01em}
+.feat p{font-size:10px;letter-spacing:.1em;text-transform:uppercase;margin-top:8px}
+.feat em{display:block;font-style:normal;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#777;margin-top:8px}
+/* reach */
+.reach{background:#000;color:#fff;margin-top:70px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;padding:56px var(--pad);position:relative;overflow:hidden;min-height:480px}
+.reach h2{font-size:clamp(22px,2.3vw,30px);font-weight:600;line-height:1.2;max-width:480px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-self:start}
+.stats div{border-top:1px solid #6aa0d0;padding-top:20px}
+.stats b{display:block;font-size:44px;font-weight:600;line-height:1}
+.stats span{display:block;font-size:9px;letter-spacing:.12em;text-transform:uppercase;margin-top:10px}
+.map{position:absolute;right:-4%;bottom:-8%;width:62%;height:78%;background:radial-gradient(ellipse at 70% 40%,#3f6580 0%,#1a2b36 45%,transparent 72%);clip-path:polygon(12% 20%,40% 8%,62% 4%,80% 14%,96% 40%,88% 70%,70% 96%,52% 70%,40% 80%,20% 62%,6% 40%);opacity:.9}
+.cities{position:absolute;right:var(--pad);bottom:24px;display:flex;flex-wrap:wrap;gap:6px 18px;max-width:55%;justify-content:flex-end;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:#cfd8de}
+.hq{position:absolute;left:var(--pad);bottom:24px;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#cfd8de}
+/* contact */
+.hc{display:grid;grid-template-columns:1fr 1.4fr;gap:60px;padding:80px var(--pad)}
+.hc h2{font-size:clamp(30px,3.4vw,46px);font-weight:600;text-transform:uppercase;line-height:1.02;letter-spacing:-.02em}
+.hc p{font-family:"Source Serif 4",Georgia,serif;font-size:17px;line-height:1.55;margin-top:34px;max-width:420px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:26px 30px;align-content:start}
+form input,form select,form textarea{font:inherit;font-size:11px;letter-spacing:.1em;text-transform:uppercase;border:0;border-bottom:1px solid #000;padding:14px 0;background:transparent;border-radius:0;outline:0;width:100%}
+form input:focus,form select:focus,form textarea:focus{border-bottom-width:2px}
+form button{grid-column:1/-1;background:#000;color:#fff;border:0;padding:18px;font:inherit;font-size:11px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+form button:hover{background:#222}
+/* footer */
+footer{border-top:1px solid #ccc;margin:0 var(--pad)}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1.1fr 1.1fr;gap:40px;padding:50px 0 60px}
+.logo{font-size:36px;font-weight:700;letter-spacing:.28em}
+.tag{font-size:9px;letter-spacing:.14em;text-transform:uppercase;margin:6px 0 18px;font-weight:600}
+footer p,footer li,footer a{font-size:12px;line-height:1.5}
+footer h4{font-size:9px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:#555;margin-bottom:14px}
+footer li{margin-bottom:10px}footer li small{display:block;font-size:10px;color:#777}
+footer a:hover{text-decoration:underline}
+.enq{display:inline-block;border:1px solid #000;padding:8px 18px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin-top:14px}
+.legal{display:flex;justify-content:space-between;border-top:1px solid #ddd;padding:20px 0;font-size:10px;color:#444}
+@media(max-width:820px){
+ .brand small{display:none}
+ .intro p{grid-column:1/-1}
+ .feat,.reach,.hc,.fgrid{grid-template-columns:1fr}
+ .map,.cities{position:static;max-width:100%;width:100%;justify-content:flex-start}
+ .map{height:200px}
+ form{grid-template-columns:1fr}
+ .legal{flex-direction:column;gap:8px}
+}
+</style>
+</head>
+<body>
+<div class="hwrap"><header>
+  <a class="brand" href="#top" aria-label="Spinelli Real Estate Prestige, home"><span class="mono">S</span><small>Prestige</small></a>
+  <nav aria-label="Main"><ul><li><a href="#projects">Projects</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</header></div>
+<main id="top">
+<h1 class="sr-only">Spinelli Real Estate Prestige: luxury property sales across the Illawarra and South Coast</h1>
+<section class="hero" aria-label="Featured properties">
+  <div class="slide on"><div class="ph g1"></div><div class="cap"><h2>The Pinnacle</h2><p>Kiama Heights · Now Selling</p></div></div>
+  <div class="slide"><div class="ph g2"></div><div class="cap"><h2>Harbourline</h2><p>Shellharbour · Now Selling</p></div></div>
+  <div class="slide"><div class="ph g3"></div><div class="cap"><h2>Oceanview Residences</h2><p>Wollongong · Sold Out</p></div></div>
+  <div class="slide"><div class="ph g4"></div><div class="cap"><h2>Cliffside House</h2><p>Gerringong · Sold Out</p></div></div>
+  <div class="dots"><button class="on" aria-label="Slide 1"></button><button aria-label="Slide 2"></button><button aria-label="Slide 3"></button><button aria-label="Slide 4"></button></div>
+</section>
+<div class="divider"></div>
+<section class="intro" id="services"><p>Specialist prestige property marketing and sales across the Illawarra and South Coast. We represent distinguished homes, waterfront estates and luxury developments, bringing local market knowledge, a private buyer network and campaign expertise to every residence we take to market.</p></section>
+<div class="sec-h" id="projects"><h2>Projects</h2><a href="#projects">All projects</a></div>
+<div class="feat">
+  <a href="#"><div class="img"><div class="ph g1"></div></div><h3>The Pinnacle</h3><p>Kiama Heights · Luxury Residences</p><em>Now Selling</em></a>
+  <a href="#"><div class="img"><div class="ph g2"></div></div><h3>Harbourline</h3><p>Shellharbour · Waterfront Apartments</p><em>Sold Out</em></a>
+  <a href="#"><div class="img"><div class="ph g3"></div></div><h3>Oceanview</h3><p>Wollongong · Penthouse Collection</p><em>Sold Out</em></a>
+</div>
+<section class="reach">
+  <div><h2>Our private database connects the Illawarra to buyers and agents in 10 cities across Australia, so every residence is seen well beyond the South Coast.</h2></div>
+  <div class="stats"><div><b>4</b><span>Estates marketed</span></div><div><b>10</b><span>Cities connected</span></div><div><b>4</b><span>Local locations</span></div></div>
+  <div class="map"></div>
+  <div class="hq">Illawarra, NSW</div>
+  <div class="cities"><span>Sydney</span><span>Newcastle</span><span>Canberra</span><span>Gold Coast</span><span>Brisbane</span><span>Melbourne</span><span>Hobart</span><span>Adelaide</span><span>Perth</span><span>Darwin</span></div>
+</section>
+<section class="hc" id="contact">
+  <div><h2>Expect more with Spinelli Prestige</h2><p>Are you looking for a sales and marketing partner with the experience, discretion and drive to help your prestige property stand out? One committed to maximising your result from before launch? We’d love to start the conversation.</p></div>
+  <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Thank you, we will be in touch'">
+    <input placeholder="First name*" required><input placeholder="Last name*" required>
+    <input type="email" placeholder="Email address*" required><input type="tel" placeholder="Phone number">
+    <select><option value="">How can we help?</option><option>Selling a prestige home</option><option>Marketing a development</option><option>Buying</option><option>Other</option></select>
+    <input placeholder="Comments">
+    <button>Submit</button>
+  </form>
+</section>
+</main>
+<footer>
+  <div class="fgrid">
+    <div><div class="logo">SPINELLI</div><div class="tag">Prestige</div><p style="max-width:260px">Prestige property sales and marketing across the Illawarra and South Coast of NSW.</p></div>
+    <div><h4>Projects</h4><ul><li>The Pinnacle<small>Kiama Heights</small></li><li>Harbourline<small>Shellharbour</small></li><li>Oceanview<small>Wollongong</small></li><li><a href="#projects">All projects</a></li></ul></div>
+    <div><h4>Services</h4><ul><li>Private Treaty & Auction Sales</li><li>Luxury Campaign Strategy</li><li>Styling & Photography</li><li>Off-Market Introductions</li><li>Buyer Qualification</li><li>Reporting & Vendor Updates</li></ul></div>
+    <div><h4>Contact</h4><p><strong>Spinelli Real Estate Prestige</strong><br>Shellharbour City Centre<br>NSW 2529<br>02 4296 0047<br>adam@spinellire.com</p><a class="enq" href="#contact">Enquire</a></div>
+  </div>
+  <div class="legal"><span>© 2026 Spinelli Real Estate. All rights reserved.</span><span>Images are indicative only.</span><a href="#top">Back to top ↑</a></div>
+</footer>
+<script>
+const s=[...document.querySelectorAll('.slide')],d=[...document.querySelectorAll('.dots button')];let i=0,t;
+function go(n){s[i].classList.remove('on');d[i].classList.remove('on');i=n;s[i].classList.add('on');d[i].classList.add('on')}
+function run(){t=setInterval(()=>go((i+1)%s.length),5000)}
+d.forEach((b,n)=>b.onclick=()=>{clearInterval(t);go(n);run()});run();
+</script>
+</body>
+</html>
