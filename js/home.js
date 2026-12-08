@@ -1,7 +1,7 @@
 /* Home page slideshow behaviour (markup is rendered at build time) */
 (function(){
   var sl=document.getElementById('slides');if(!sl)return;
-  var P=window.PROJECTS.filter(function(p){return p.image});
+  var P=window.SLIDES;
   var s=sl.querySelectorAll('.s'),d=sl.querySelectorAll('.dots button'),i=0,t;
   function go(n){i=(n+P.length)%P.length;s.forEach(function(e,k){e.classList.toggle('on',k===i)});d.forEach(function(e,k){e.classList.toggle('on',k===i)});
     document.getElementById('cn').textContent=P[i].name;document.getElementById('cs').textContent=[P[i].suburb,STATUSES[P[i].status]].filter(Boolean).join(' · ')}
