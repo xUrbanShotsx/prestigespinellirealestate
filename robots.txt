@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /*?project=
+Disallow: /api/
+
+Sitemap: https://prestige.spinellirealestate.com.au/sitemap.xml
