@@ -13,15 +13,21 @@ window.SITE = {
 /* One object per prestige listing. status: 'selling' | 'soon' | 'sold'; type: 'acreage' | 'house' | 'apartment' */
 window.PROJECTS = [
   { slug:'32-larkins-lane', name:'32 Larkins Lane', suburb:'Yallah', status:'selling', type:'acreage', image:'img/32-larkins-lane.webp',
-    description:['An outstanding quality-built acreage residence on 1.24 hectares within one of the area\u2019s most exclusive and tightly held estates.'] }
+    description:['An outstanding quality-built acreage residence on 1.24 hectares within one of the area\u2019s most exclusive and tightly held estates.'] },
+  { slug:'12-nautica-crescent', name:'12 Nautica Crescent', suburb:'Shell Cove', status:'selling', type:'house', image:'img/12-nautica-crescent.webp',
+    description:['A sunlit, as-new Hamptons-style residence with a plunge pool, 700m from South Beach and a short stroll to the Marina.'] }
 ];
 
 /* Home page slideshow: one frame per photo of the listing */
-window.SLIDES = [2,3,4,5].map(function(n){return {slug:'32-larkins-lane', name:'32 Larkins Lane', suburb:'Yallah', status:'selling', image:'img/32-larkins-lane/'+n+'.webp'}});
-window.SLIDES[0].image='img/32-larkins-lane.webp';
+window.SLIDES = [
+  {slug:'32-larkins-lane', name:'32 Larkins Lane', suburb:'Yallah', status:'selling', image:'img/32-larkins-lane.webp'},
+  {slug:'12-nautica-crescent', name:'12 Nautica Crescent', suburb:'Shell Cove', status:'selling', image:'img/12-nautica-crescent.webp'},
+  {slug:'32-larkins-lane', name:'32 Larkins Lane', suburb:'Yallah', status:'selling', image:'img/32-larkins-lane/3.webp'},
+  {slug:'12-nautica-crescent', name:'12 Nautica Crescent', suburb:'Shell Cove', status:'selling', image:'img/12-nautica-crescent/1.webp'}
+];
 
 window.STATUSES = { selling: 'For Sale', soon: 'Coming Soon', sold: 'Sold' };
-window.TYPES = { acreage:'Acreage Residence', house:'Houses', apartment:'Apartments' };
+window.TYPES = { acreage:'Acreage Residence', house:'Residence', apartment:'Apartments' };
 
 window.SERVICES = [
  { "title":"Appraisal & Pricing Strategy",
@@ -74,9 +80,21 @@ window.PAGES = {
    {h:'The Location', p:'Strategically positioned with excellent access north to Wollongong and south along the coast, a rare combination of acreage scale and central Illawarra connectivity. A long-term lifestyle residence of scale, quality and enduring appeal.', media:{layout:'pair', imgs:['img/32-larkins-lane/7.webp','img/32-larkins-lane/8.webp']}}
   ],
   features:['Exceptional quality-built residence set on 1.24 hectares of land','Located within a tightly held estate where properties are rarely offered to the market','Soaring high ceilings throughout, creating an enhanced sense of space and light','Thoughtfully designed floorplan prioritising comfort, longevity and everyday living','Double garage, additional carport and a generous driveway','Expansive landholding offering flexibility, privacy and future lifestyle potential','Solid, well-considered construction reflecting a home built to endure','Excellent access north to Wollongong and south along the coast']
+ },
+ '12-nautica-crescent': { address:'12 Nautica Crescent, Shell Cove NSW 2529', category:'Residence', price:'Price guide $1,950,000 \u00b7 4 bed \u00b7 3 bath \u00b7 2 car \u00b7 319 sqm',
+  hero:'img/12-nautica-crescent.webp', headline:'Sunlit sophistication and a sought-after lifestyle in Shell Cove.',
+  intro:'Sunlit sophistication meets coastal charm in this stunning, as-new residence. Within walking distance of the Marina and South Beach and spanning two levels, you\u2019ll be impressed from the moment you arrive.',
+  lead:{layout:'full', imgs:['img/12-nautica-crescent/9.webp']},
+  sections:[
+   {h:'The Residence', p:'A grand entry welcomes you with a dramatic void, feature wall and dazzling chandelier, with Hamptons-style elegance continuing in the gourmet kitchen. The custom island and breakfast bar makes mealtimes easy, with a butler\u2019s pantry to keep mess out of sight. The main living and dining area wraps around this space, bathed in natural light through extensive glazing.', media:{layout:'pair', imgs:['img/12-nautica-crescent/8.webp','img/12-nautica-crescent/7.webp']}},
+   {h:'Upstairs', p:'A second light-filled living area opens to a sunny balcony, a charming spot to retreat. Three bedrooms grace the top floor, including a spacious master suite with a walk-in robe and a stunning ensuite. A fourth bedroom and a third modern bathroom downstairs are ideal for guests.', media:{layout:'pair', imgs:['img/12-nautica-crescent/5.webp','img/12-nautica-crescent/2.webp']}},
+   {h:'The Bathrooms', p:'The main bathroom features full-height tiling and a freestanding bath, while a heated towel rail adds a touch of indulgence to the ensuite.', media:{layout:'pair', imgs:['img/12-nautica-crescent/3.webp','img/12-nautica-crescent/4.webp']}},
+   {h:'Indoors, Outdoors', p:'Pillarless corner sliding doors facilitate a seamless connection between indoors and out. Entertain guests on the covered alfresco, with strip heaters and a ceiling fan, overlooking the sparkling plunge pool, with an outdoor shower and easy-care gardens.', media:{layout:'pair', imgs:['img/12-nautica-crescent/6.webp','img/12-nautica-crescent/1.webp']}},
+   {h:'The Location', p:'Stroll to South Beach or the Shellharbour pools, dine waterside at the nearby Marina or explore the Shellharbour Village cafes, award-winning restaurants and speciality boutiques. Parks, sporting fields, supermarkets and schools are close, with Shellharbour Public School and Stella Maris Catholic School within 1.5km.'}
+  ],
+  features:['Sunlit and sophisticated expression of Hamptons elegance','Sought-after location, 700m from the beach','Two levels, as-new, across a spacious 222m\u00b2 floor plan','Grand entry with void, feature wall and chandelier','Gourmet kitchen with custom island/breakfast bar, statement lighting and butler\u2019s pantry','Living and dining wraps around the kitchen with extensive glazing','Pillarless corner sliding doors to the covered alfresco','Second light-filled living area upstairs opening to a sunny balcony','Spacious master suite with walk-in robe and stunning ensuite','Full-height tiling, freestanding bath and heated towel rail','Ground floor bedroom with built-in robe and a third modern bathroom','Plunge pool, outdoor shower and easy-care gardens','Double garage and driveway parking']
  }
 };
-
 /* Reach map: places in Australia our database connects to. EDIT THIS LIST to match reality.
    side = where the label sits relative to the pin: t, b, l, r */
 window.REACH = { markets: [

@@ -418,3 +418,6 @@ body[data-page="project"]{--pad:20px}
 .feat:has(>a:only-child){grid-template-columns:1fr}
 .feat:has(>a:only-child) .ph{aspect-ratio:21/9}
 @media(max-width:900px){.feat:has(>a:only-child) .ph{aspect-ratio:4/3}}
+.feat:has(>a:nth-child(2):last-child){grid-template-columns:repeat(2,1fr)}
+.feat:has(>a:nth-child(2):last-child) .ph{aspect-ratio:4/3}
+@media(max-width:900px){.feat:has(>a:nth-child(2):last-child){grid-template-columns:1fr}}
